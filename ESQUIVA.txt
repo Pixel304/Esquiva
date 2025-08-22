@@ -1,0 +1,17 @@
+ESQUIVA
+
+Es un juego creado en PyQt5 en el cual tendras que mover al personaje para esquivar los bloques que van cayendo y hacer el mayor puntaje posible.
+En este programa puedes:
+-Pasar un buen rato jugando
+
+Lo puedes ocupar para jugar 
+
+Para hacerlo debes tener los siguientes modulos:
+import sys  
+import random
+from  PyQt5.QtWidgets import*
+from PyQt5.QtGui import*
+from PyQt5.QtCore import *
+from PyQt5.QtMultimedia import*
+
+Autor: Paolo Palacios Rodriguez
